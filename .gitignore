@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.env/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Large binary model / embedding artifacts
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+
+# Large local image corpus
+data/images/
+data/raw_images/
+data/streetview_images/
+
+# Keep experiment records trackable:
+# do not ignore *.csv, *.json, *.yaml, *.md, or result *.png files.
