@@ -13,11 +13,11 @@ from PIL import Image
 
 
 # =========================
-# 配置区：只需要改这里
+# 配置区
 # =========================
 # 当前仓库根目录没有 annotation.csv；实际检测到的标注文件在
 # D:\SelfProject\IdentifyChargingStation\newGetImages\pano_tiles_output\annotation.csv。
-# 如果你以后把 annotation.csv 和 annotation 图片目录移到仓库根目录，
+# 如果以后把 annotation.csv 和 annotation 图片目录移到仓库根目录，
 # 把 PROJECT_ROOT 改成 r"D:\SelfProject\IdentifyChargingStation" 即可。
 PROJECT_ROOT = r"D:\SelfProject\IdentifyChargingStation\newGetImages\pano_tiles_output"
 ANNOTATION_CSV = os.path.join(PROJECT_ROOT, "annotation.csv")
