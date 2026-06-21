@@ -1,0 +1,11 @@
+﻿method,level,score_bin,bin_left,bin_right,sample_count,true_keep_count,true_filter_count,keep_rate_in_bin,sample_fraction,keep_coverage,total_count,true_keep_total,score_note
+fusion_linear_svc,image,"[0.0, 0.1)",0.0,0.1,2,0,2,0.0,0.0039447731755424065,0.0,507,86,"score_probability is sigmoid(decision_score), not a calibrated probability."
+fusion_linear_svc,image,"[0.1, 0.2)",0.1,0.2,26,1,25,0.038461538461538464,0.05128205128205128,0.011627906976744186,507,86,"score_probability is sigmoid(decision_score), not a calibrated probability."
+fusion_linear_svc,image,"[0.2, 0.3)",0.2,0.3,116,7,109,0.0603448275862069,0.22879684418145957,0.08139534883720931,507,86,"score_probability is sigmoid(decision_score), not a calibrated probability."
+fusion_linear_svc,image,"[0.3, 0.4)",0.3,0.4,121,5,116,0.04132231404958678,0.23865877712031558,0.05813953488372093,507,86,"score_probability is sigmoid(decision_score), not a calibrated probability."
+fusion_linear_svc,image,"[0.4, 0.5)",0.4,0.5,107,8,99,0.07476635514018691,0.21104536489151873,0.09302325581395349,507,86,"score_probability is sigmoid(decision_score), not a calibrated probability."
+fusion_linear_svc,image,"[0.5, 0.6)",0.5,0.6,57,16,41,0.2807017543859649,0.11242603550295859,0.18604651162790697,507,86,"score_probability is sigmoid(decision_score), not a calibrated probability."
+fusion_linear_svc,image,"[0.6, 0.7)",0.6,0.7,45,29,16,0.6444444444444445,0.08875739644970414,0.3372093023255814,507,86,"score_probability is sigmoid(decision_score), not a calibrated probability."
+fusion_linear_svc,image,"[0.7, 0.8)",0.7,0.8,20,11,9,0.55,0.03944773175542406,0.12790697674418605,507,86,"score_probability is sigmoid(decision_score), not a calibrated probability."
+fusion_linear_svc,image,"[0.8, 0.9)",0.8,0.9,11,7,4,0.6363636363636364,0.021696252465483234,0.08139534883720931,507,86,"score_probability is sigmoid(decision_score), not a calibrated probability."
+fusion_linear_svc,image,"[0.9, 1.0]",0.9,1.0,2,2,0,1.0,0.0039447731755424065,0.023255813953488372,507,86,"score_probability is sigmoid(decision_score), not a calibrated probability."
