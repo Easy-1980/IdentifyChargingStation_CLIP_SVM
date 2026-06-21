@@ -133,8 +133,7 @@ def safe_get_image(url: str, timeout: int = 12, debug: bool = False) -> Optional
 
 def test_original_url(base_url: str, out_dir: str, point_name: str) -> bool:
     """
-    先测试你复制来的原始 URL 是否能下载。
-    如果这个都不行，就不要继续枚举。
+    测试复制来的原始 URL 是否能下载。
     """
     ensure_dir(out_dir)
 
