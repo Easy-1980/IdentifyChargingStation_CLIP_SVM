@@ -1,0 +1,4 @@
+run_time=2026-06-21T15:03:39
+output_dir=D:\SelfProject\IdentifyChargingStation\newGetImages\pano_tiles_output\outputs_full_crop_fusion
+fold_source=D:\SelfProject\IdentifyChargingStation\newGetImages\pano_tiles_output\outputs_ganzhou_hard_negative\cv_oof_predictions.csv
+strict_nested_grouped_cv=true

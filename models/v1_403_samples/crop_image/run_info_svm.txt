@@ -1,0 +1,12 @@
+run_time=2026-06-21T12:05:49
+python=3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]
+platform=Windows-10-10.0.22631-SP0
+torch=2.5.1+cu121
+numpy=2.2.6
+pandas=2.3.3
+sklearn=1.7.2
+matplotlib=3.10.9
+pillow=12.2.0
+transformers=5.9.0
+fold_source=D:\SelfProject\IdentifyChargingStation\newGetImages\pano_tiles_output\outputs\cv_oof_predictions.csv
+metrics={"accuracy": 0.6650124069478908, "average_precision": 0.6239410409340982, "fn": 15, "fp": 120, "keep_f1": 0.5126353790613718, "keep_precision": 0.3717277486910995, "keep_recall": 0.8255813953488372, "tn": 197, "tp": 71}
