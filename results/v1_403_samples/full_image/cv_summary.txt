@@ -1,0 +1,29 @@
+CLIP embedding + LinearSVC grouped CV summary
+run_time=2026-06-21T11:14:04
+
+Important note: score_probability is sigmoid(decision_score). It is useful for ranking and reading, but it is not a calibrated probability.
+
+Fold metric mean/std:
+- precision: mean=0.5076, std=0.1217
+- recall: mean=0.5787, std=0.0814
+- f1: mean=0.5315, std=0.0881
+- accuracy: mean=0.7820, std=0.0537
+- pr_auc: mean=0.6311, std=0.1097
+
+Overall OOF metrics:
+- precision=0.4900
+- recall=0.5698
+- f1=0.5269
+- accuracy=0.7816
+- pr_auc=0.5981
+- confusion_matrix: TN=266, FP=51, FN=37, TP=49
+
+Overall point-level OOF metrics:
+- precision=0.6066
+- recall=0.7255
+- f1=0.6607
+- accuracy=0.6238
+- pr_auc=0.7656
+- confusion_matrix: TN=26, FP=24, FN=14, TP=37
+
+Recall is especially important for this coarse screening task; accuracy alone is not enough.
