@@ -49,7 +49,7 @@ else:
 
 
 # =========================
-# 配置区：只需要改这里
+# 配置区
 # =========================
 # 必须与 extract_clip_embeddings.py 的 PROJECT_ROOT / OUTPUT_DIR 保持一致。
 PROJECT_ROOT = r"D:\SelfProject\IdentifyChargingStation\newGetImages\pano_tiles_output"
