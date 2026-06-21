@@ -1,0 +1,48 @@
+{
+  "annotation_csv": "D:\\SelfProject\\IdentifyChargingStation\\newGetImages\\pano_tiles_output\\annotation.csv",
+  "baseline_oof_source": "D:\\SelfProject\\IdentifyChargingStation\\newGetImages\\pano_tiles_output\\outputs_ganzhou_hard_negative\\cv_oof_predictions.csv",
+  "class_weight": "balanced",
+  "crop_config": {
+    "layout": "full + 3x2 crops",
+    "overlap": 0.15,
+    "views": [
+      "full",
+      "r0_c0",
+      "r0_c1",
+      "r0_c2",
+      "r1_c0",
+      "r1_c1",
+      "r1_c2"
+    ]
+  },
+  "crop_embedding_source": "D:\\SelfProject\\IdentifyChargingStation\\newGetImages\\pano_tiles_output\\outputs_crop_mil_svm_ganzhou_hard_negative\\crop_embeddings.npz",
+  "crop_mil_model": "StandardScaler + LinearSVC, MIL selected one view per image",
+  "experiment": "full_crop_fusion_nested_grouped_cv",
+  "filter_count": 421,
+  "fold_source": "D:\\SelfProject\\IdentifyChargingStation\\newGetImages\\pano_tiles_output\\outputs_ganzhou_hard_negative\\cv_oof_predictions.csv",
+  "full_embedding_source": "D:\\SelfProject\\IdentifyChargingStation\\newGetImages\\pano_tiles_output\\outputs_ganzhou_hard_negative\\clip_embeddings.npz",
+  "full_metadata_source": "D:\\SelfProject\\IdentifyChargingStation\\newGetImages\\pano_tiles_output\\outputs_ganzhou_hard_negative\\embedding_metadata.csv",
+  "full_model": "StandardScaler + LinearSVC",
+  "fusion_models": [
+    "StandardScaler + LogisticRegression",
+    "StandardScaler + LinearSVC"
+  ],
+  "hard_negative_rule": "station_id or image_id starts with GanZhou",
+  "inner_folds": 5,
+  "inner_group_field": "point_name",
+  "keep_count": 86,
+  "numpy": "2.2.6",
+  "outer_folds": 5,
+  "outer_group_field": "point_name",
+  "output_dir": "D:\\SelfProject\\IdentifyChargingStation\\newGetImages\\pano_tiles_output\\outputs_full_crop_fusion",
+  "pandas": "2.3.3",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "point_name_count": 127,
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "random_state": 42,
+  "reused_crop_embedding": true,
+  "reused_full_embedding": true,
+  "run_time": "2026-06-21T15:02:50",
+  "sample_count": 507,
+  "sklearn": "1.7.2"
+}
