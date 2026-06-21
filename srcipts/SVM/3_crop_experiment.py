@@ -34,7 +34,7 @@ from sklearn.svm import LinearSVC
 
 
 # =========================
-# 配置区：双击运行时只需要改这里
+# 配置区
 # =========================
 PROJECT_ROOT = Path(r"D:\SelfProject\IdentifyChargingStation\newGetImages\pano_tiles_output")
 ANNOTATION_CSV = PROJECT_ROOT / "annotation.csv"
