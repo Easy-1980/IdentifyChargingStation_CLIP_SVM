@@ -1,0 +1,8 @@
+﻿target_recall,threshold,precision,recall,f1,accuracy,tn,fp,fn,tp,predicted_keep_count,total_count,true_keep_count,threshold_note
+0.6,0.3840631788994159,0.65,0.6046511627906976,0.6265060240963856,0.8777120315581854,393,28,34,52,80,507,86,"score_probability is sigmoid(decision_score), but threshold is on decision_score."
+0.7,-0.0066286253191533,0.5446428571428571,0.7093023255813954,0.6161616161616161,0.8500986193293886,370,51,25,61,112,507,86,"score_probability is sigmoid(decision_score), but threshold is on decision_score."
+0.8,-0.5833752563663274,0.41818181818181815,0.8023255813953488,0.549800796812749,0.777120315581854,325,96,17,69,165,507,86,"score_probability is sigmoid(decision_score), but threshold is on decision_score."
+0.85,-1.171133908306915,0.2737226277372263,0.872093023255814,0.4166666666666667,0.5857988165680473,222,199,11,75,274,507,86,"score_probability is sigmoid(decision_score), but threshold is on decision_score."
+0.9,-1.723115246679916,0.2136986301369863,0.9069767441860465,0.3458980044345898,0.4181459566074951,134,287,8,78,365,507,86,"score_probability is sigmoid(decision_score), but threshold is on decision_score."
+0.95,-2.190926701834204,0.18981481481481483,0.9534883720930233,0.3166023166023166,0.30177514792899407,71,350,4,82,432,507,86,"score_probability is sigmoid(decision_score), but threshold is on decision_score."
+1.0,-3.0532515102996545,0.17659137577002054,1.0,0.30017452006980805,0.20907297830374755,20,401,0,86,487,507,86,"score_probability is sigmoid(decision_score), but threshold is on decision_score."
