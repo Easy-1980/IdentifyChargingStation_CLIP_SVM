@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+numpy==2.2.6
+pandas==2.3.3
+Pillow==12.2.0
+matplotlib==3.10.9
+scikit-learn==1.7.2
+torch==2.5.1+cu121
+transformers==5.9.0
+requests
