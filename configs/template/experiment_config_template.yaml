@@ -1,0 +1,40 @@
+﻿project:
+  name: charging_pile_streetview_screening
+  random_state: 42
+
+data:
+  annotation_csv: data/annotations/annotation_current.csv
+  group_field: point_name
+  positive_label: keep
+  negative_label: filter
+  invalid_label: invalid
+
+embedding:
+  model_name: laion/CLIP-ViT-B-32-laion2B-s34B-b79K
+  backend: transformers
+  local_files_only: true
+  batch_size: 32
+
+baseline:
+  model: LinearSVC
+  class_weight: balanced
+  n_splits: 5
+  max_iter: 20000
+
+crop_mil:
+  crop_rows: 2
+  crop_cols: 3
+  crop_overlap: 0.15
+  mil_max_iterations: 3
+
+evaluation:
+  primary_metrics:
+    - keep_recall
+    - average_precision
+    - precision
+    - f1
+  threshold_target_recalls:
+    - 0.70
+    - 0.80
+    - 0.85
+    - 0.90
