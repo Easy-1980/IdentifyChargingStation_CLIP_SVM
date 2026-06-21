@@ -1,0 +1,26 @@
+run_time=2026-06-21T14:12:45
+python=3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]
+platform=Windows-10-10.0.22631-SP0
+torch=2.5.1+cu121
+pandas=2.3.3
+numpy=2.2.6
+pillow=12.2.0
+transformers=5.9.0
+open_clip_torch=not installed
+clip_backend=transformers
+hf_model_name=laion/CLIP-ViT-B-32-laion2B-s34B-b79K
+model_name=ViT-B-32
+pretrained=laion2b_s34b_b79k
+local_files_only=True
+device=cuda
+batch_size=32
+project_root=D:\SelfProject\IdentifyChargingStation\newGetImages\pano_tiles_output
+annotation_csv=D:\SelfProject\IdentifyChargingStation\newGetImages\pano_tiles_output\annotation.before_ganzhou_hard_negative_20260621_140835.csv
+annotation_rows=404
+embedding_count=507
+new_embeddings_this_run=0
+skipped_cached_this_run=403
+failures_this_run=1
+embedding_dim=512
+
+Note: this script extracts image embeddings only. It does not use text prompts.
